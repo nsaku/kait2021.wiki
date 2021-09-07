@@ -44,14 +44,17 @@
 
 [第１３－１５回　補足、発表会](https://github.com/nsaku/kait2021/raw/master/210916_lecture13-15.pdf)<br/>
 
+<!-- 
 ### 9月26日更新<br/>
 発表会お疲れさまでした！
 
-[各班の発表会スライド（zipファイル4.3 MB、要PW）](https://github.com/nsaku/kait2020/raw/master/200919_happyo_slides.zip)<br/>
+[各班の発表会スライド（zipファイル4.3 MB、要PW）](https://github.com/nsaku/kait2021/raw/master/210916_happyo_slides.zip)<br/>
+
+-->
 
 # 主要なサイト
 
-[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2020/)<br/>
+[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2021/)<br/>
 
 [Google](https://google.co.jp)<br/>
 [paiza.io](https://paiza.io/ja)<br/>
