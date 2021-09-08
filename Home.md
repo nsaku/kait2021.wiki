@@ -1,4 +1,4 @@
-# 資料
+# 2021年度　資料
 
 ## 1日目 (9月13日）：データの見える化
 
@@ -8,10 +8,10 @@
 
 ### 資料
 
-[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2021/raw/master/210913_google_enquete.pdf)<br/>
-[Excelの基本操作](https://github.com/nsaku/kait2021/raw/master/210913_excel_basic.pdf)<br/>
-[Pythonで平均値計算](https://github.com/nsaku/kait2021/raw/master/210913_python.pdf)<br/>
-[身長データ(要PW)](https://github.com/nsaku/kait2021/raw/master/210913_shincho.zip)
+[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2021/raw/master/210913_sup_google_enquete.pdf)<br/>
+[Excelの基本操作](https://github.com/nsaku/kait2021/raw/master/210913_sup_excel_basic_use.pdf)<br/>
+[Pythonで平均値計算](https://github.com/nsaku/kait2021/raw/master/210913_sup_paiza_python.pdf)<br/>
+<!-- [身長データ(要PW)](https://github.com/nsaku/kait2021/raw/master/210913_shincho.zip) -->
 
 ## 2日目 (9月14日）：検定のこれだけは
 
@@ -21,9 +21,9 @@
 
 ### 資料
 
-[Excelで分布を描く](https://github.com/nsaku/kait2021/raw/master/210914_excel_dist.pdf)<br/>
-[身長データの基本統計量のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_shincho_kihon.xlsx)<br/>
-[検定・分布のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_kentei_bunpu.xlsx)<br/>
+[Excelで分布を描く](https://github.com/nsaku/kait2021/raw/master/210914_sup_excel_dist.pdf)<br/>
+<!-- [身長データの基本統計量のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_shincho_kihon.xlsx)<br/> -->
+<!-- [検定・分布のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_kentei_bunpu.xlsx)<br/> -->
 
 ## 3日目 (9月15日）：分散分析と多変量解析の雰囲気
 
@@ -32,12 +32,12 @@
 ### 資料
 
 [分散分析計算用Excel](https://github.com/nsaku/kait2021/raw/master/210915_anova.xlsx)<br/>
-[Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2021/raw/master/210915_excel_todoran_format.pdf)<br/>
+[Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2021/raw/master/210915_sup_excel_todoran_format.pdf)<br/>
 
 [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算](https://github.com/nsaku/kait2021/raw/master/210915_todoran.xlsx)<br/>
-[お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2021/raw/master/210915_okonomi.zip)<br/>
-[（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2021/raw/master/210915_metaboanalyst.pdf)<br/>
-[複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2021/raw/master/210915_convert.zip)<br/>
+<!-- [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2021/raw/master/210915_okonomi.zip)<br/> -->
+[（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2021/raw/master/210915_sup_metaboanalyst.pdf)<br/>
+<!-- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2021/raw/master/210915_convert.zip)<br/> -->
 
 
 ## 4日目 (9月16日）：補足、発表会
