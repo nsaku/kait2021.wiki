@@ -14,8 +14,8 @@
 
 ### データ
 
-[身長データ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_shincho.zip)
-[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_toukei_image_pareto.zip)
+[身長データ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_shincho.zip)<br/>
+[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_toukei_image_pareto.zip)<br/>
 
 ## 2日目 (9月14日）：検定のこれだけは
 
