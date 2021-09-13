@@ -11,9 +11,11 @@
 [Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2021/raw/main/210913_sup_google_enquete.pdf)<br/>
 [Excelの基本操作](https://github.com/nsaku/kait2021/raw/main/210913_sup_excel_basic_use.pdf)<br/>
 [Pythonで平均値計算](https://github.com/nsaku/kait2021/raw/main/210913_sup_paiza_python.pdf)<br/>
+
 ### データ
-[身長データ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_shincho_data.zip)
-[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_toukei.zip)
+
+[身長データ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_shincho.zip)
+[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_toukei_image_pareto.zip)
 
 ## 2日目 (9月14日）：検定のこれだけは
 
