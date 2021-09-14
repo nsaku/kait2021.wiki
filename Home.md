@@ -26,8 +26,8 @@
 ### 資料
 
 [Excelで分布を描く](https://github.com/nsaku/kait2021/raw/main/210914_sup_excel_dist.pdf)<br/>
-<!-- [身長データの基本統計量のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_shincho_kihon.xlsx)<br/> -->
-<!-- [検定・分布のExcel計算例](https://github.com/nsaku/kait2021/raw/master/210914_kentei_bunpu.xlsx)<br/> -->
+[身長データの基本統計量のExcel計算例（要PW）](https://github.com/nsaku/kait2021/raw/main/210913_data_shincho_kihon.zip)<br/>
+[検定・分布のExcel計算例](https://github.com/nsaku/kait2021/raw/main/210914_kentei_bunpu.xlsx)<br/>
 
 ## 3日目 (9月15日）：分散分析と多変量解析の雰囲気
 
