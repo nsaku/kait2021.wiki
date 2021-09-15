@@ -35,7 +35,7 @@
 
 ### 資料
 
-<!-- [分散分析計算用Excel](https://github.com/nsaku/kait2021/raw/master/210915_anova.xlsx)<br/> -->
+[分散分析計算用Excel](https://github.com/nsaku/kait2021/raw/main/210915_anova.xlsx)<br/>
 [Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2021/raw/main/210915_sup_excel_todoran_format.pdf)<br/>
 [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算](https://github.com/nsaku/kait2021/raw/main/210915_todoran.xlsx)<br/>
 
