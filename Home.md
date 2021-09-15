@@ -40,7 +40,7 @@
 [Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算](https://github.com/nsaku/kait2021/raw/main/210915_todoran.xlsx)<br/>
 
 <!-- [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2021/raw/master/210915_okonomi.zip)<br/> -->
-[（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2021/raw/master/210915_sup_metaboanalyst.pdf)<br/>
+[（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2021/raw/main/210915_sup_metaboanalyst.pdf)<br/>
 <!-- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2021/raw/master/210915_convert.zip)<br/> -->
 
 
